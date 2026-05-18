@@ -1,0 +1,20 @@
+.hero-gradient {
+    background: linear-gradient(
+        135deg,
+        #ffd6ea 0%,
+        #ffc2df 50%,
+        #ff9fcb 100%
+    );
+}
+
+.hero-card {
+    transition: 0.3s ease;
+}
+
+.hero-card:hover {
+    transform: translateY(-10px);
+}
+
+.glow-button {
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+}
